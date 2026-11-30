@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast & Food - Sitio Web Oficial</title>
+
+    <!-- Framework Bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Fuentes PARA LA TIPOGRAFIA -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body id="top" data-bs-spy="scroll" data-bs-target="#navbarPrincipal" tabindex="0">
+
+    <!-- LA BARRA DE NAVEGACION -->
+    <nav id="navbarPrincipal" class="navbar navbar-expand-lg navbar-dark fixed-top barra-nav">
+        <div class="container">
+            <a class="navbar-brand fuente-juego text-warning" href="#inicio"> Fast & Food</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="menuNavegacion">
+                <ul class="navbar-nav gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tematica">Temática</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#jugar">Jugar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produccion">Producción</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#equipo">Equipo</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PORTADA -->
+    <header id="inicio" class="seccion-portada d-flex align-items-center text-center">
+        <div class="container">
+            <h1 class="display-3 fuente-juego text-warning mb-4 sombra-titulo">FAST & FOOD</h1>
+            <p class="lead mx-auto mb-5 subtitulo-portada">
+                Bienvenidos al sitio web de nuestro Trabajo Final en p5.js, donde reunimos una aventura gráfica y un
+                videojuego. Conocé nuestra propuesta y entrá a jugar.
+            </p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="#jugar" class="btn btn-warning btn-lg boton-principal">▶ JUGAR AHORA</a>
+                <a href="#tematica" class="btn btn-outline-light btn-lg boton-principal">CONOCER EL CASO</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 1: TEMÁTICA -->
+    <section id="tematica" class="py-5 fondo-oscuro">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fuente-juego text-warning h3 mb-3">01. LA TEMÁTICA</h2>
+                <div class="separador mx-auto"></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-12">
+                    <div class="recuadro-destacado p-4">
+                        <h3 class="h4 text-warning fw-bold mb-3">La historia detrás del proyecto.</h3>
+                        <p>
+                            <strong> Fast & Food combina comedia, investigación y aventura</strong> en un local de
+                            comida rápida. La historia comienza cuando dos compañeros encuentran a su supervisor
+                            amordazado y descubren el robo de la receta secreta, dando inicio a una investigación con
+                            pistas extrañas y decisiones que afectan el desarrollo de la historia. A partir de la
+                            aventura gráfica surge el videojuego, que continúa con una persecución repleta de
+                            obstáculos.
+                        </p>
+                        <p class="mb-0">
+                            La idea nació de nuestro interés por las películas de <strong>comedia policial y de
+                                investigación</strong>, combinado con el gusto por la estética <strong>Pixel
+                                Art</strong> inspirada en los videojuegos clásicos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container text-end mt-3">
+            <a href="#top" class="volver-arriba fuente-juego">↑ SUBIR</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2: ACCESO A LA AVENTURA Y AL JUEGO -->
+    <section id="jugar" class="py-5 fondo-profundo">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fuente-juego text-warning h3 mb-3">02. JUGÁ LAS EXPERIENCIAS</h2>
+                <p class="text-secondary">Seleccioná cuál proyecto querés jugar directamente desde acá</p>
+                <div class="separador mx-auto"></div>
+            </div>
+
+            <div class="row g-4">
+                <!-- TARJETA TP1 -->
+                <div class="col-md-6">
+                    <div class="recuadro-destacado p-4 h-100 d-flex flex-column justify-content-between text-center">
+                        <div>
+                            <div class="recuadro-juego mb-4 d-flex align-items-center justify-content-center">
+                                <span class="fuente-juego text-warning fs-5">🍔 TP1: AVENTURA GRÁFICA </span>
+                            </div>
+                            <h3 class="h4 fw-bold text-white mb-2">Aventura Gráfica Interactiva</h3>
+                            <p class="text-light mb-4">
+                                <strong>Sinopsis:</strong> Es la 1:00 AM en el local y el caso arranca con una escena
+                                inesperada en la cámara frigorífica. Entre pistas accidentales, situaciones absurdas y
+                                decisiones improvisadas, vas a investigar el lugar, seguir sospechosos y definir tu
+                                propia estrategia antes de que sea tarde..
+                            </p>
+                        </div>
+                        <button class="btn btn-warning boton-principal w-100" data-sketch="tp final parte 1/index.html">
+                            JUGAR </button>
+                    </div>
+                </div>
+
+                <!-- TARJETA TP2 -->
+                <div class="col-md-6">
+                    <div class="recuadro-destacado p-4 h-100 d-flex flex-column justify-content-between text-center">
+                        <div>
+                            <div class="recuadro-juego mb-4 d-flex align-items-center justify-content-center">
+                                <span class="fuente-juego text-danger fs-5">🕹️ TP2: VIDEOJUEGO</span>
+                            </div>
+                            <h3 class="h4 fw-bold text-white mb-2">Videojuego Fast & Food</h3>
+                            <p class="text-light mb-4">
+                                <strong>Sinopsis:</strong> Retoma la persecución tras el sospechoso encapuchado luego de
+                                quedarse sin combustible. Subidos a una bicicleta doble improvisada, el objetivo es
+                                esquivar los obstáculos del camino y alcanzarlo antes de que escape.
+                            </p>
+                        </div>
+                        <button class="btn btn-danger boton-principal w-100" data-sketch="tpfinalparte2/index.html">
+                            JUGAR </button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container text-end mt-3">
+            <a href="#top" class="volver-arriba fuente-juego">↑ SUBIR</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: PROCESO DE PRODUCCION -->
+    <section id="produccion" class="py-5 fondo-oscuro">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fuente-juego text-warning h3 mb-3">03. PROCESO DE PRODUCCIÓN</h2>
+                <p class="text-secondary">Cómo pasamos de la idea inicial y el diseño hasta el desarrollo</p>
+                <div class="separador mx-auto"></div>
+            </div>
+
+            <div class="row g-4">
+                <!-- ETAPA 1 -->
+                <div class="col-md-4">
+                    <div class="tarjeta-proceso p-4 h-100">
+                        <div class="fuente-juego text-warning mb-3">ETAPA 01</div>
+                        <h3 class="h5 fw-bold text-white mb-3">Idea y Estructura</h3>
+                        <p class="small text-light mb-0">
+                            El universo surge de nuestro interés por las comedias de investigación, tomando como
+                            referencia el humor y el enfoque de La Pantera Rosa y Misterio a bordo. A partir de ahí
+                            intercambiamos ideas, estructuramos la aventura gráfica mediante un diagrama de flujo en
+                            Figma y definimos allí la escena que dio origen al videojuego.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ETAPA 2 -->
+                <div class="col-md-4">
+                    <div class="tarjeta-proceso p-4 h-100">
+                        <div class="fuente-juego text-warning mb-3">ETAPA 02</div>
+                        <h3 class="h5 fw-bold text-white mb-3">Pixel Art y Sonido</h3>
+                        <p class="small text-light mb-0">
+                            Para construir la <strong>identidad visual</strong> armamos un tablero de referencia
+                            estética y generamos los escenarios y personajes mediante herramientas de Inteligencia
+                            Artificial con estética <strong>Pixel Art</strong>. La <strong>música y los efectos</strong>
+                            de ambos proyectos son de bancos de audio gratuitos sin derechos de autor.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ETAPA 3 -->
+                <div class="col-md-4">
+                    <div class="tarjeta-proceso p-4 h-100">
+                        <div class="fuente-juego text-warning mb-3">ETAPA 03</div>
+                        <h3 class="h5 fw-bold text-white mb-3">Desarrollo</h3>
+                        <p class="small text-light mb-0">
+                            Ambos proyectos se desarrollaron con p5.js en Visual Studio Code mediante un trabajo
+                            colaborativo. En la aventura gráfica se utilizaron arreglos, funciones con parámetros y
+                            sonido, y en el videojuego se incorporó además programación orientada a objetos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container text-end mt-3">
+            <a href="#top" class="volver-arriba fuente-juego">↑ SUBIR</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: EQUIPO -->
+    <section id="equipo" class="py-5 fondo-profundo">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fuente-juego text-warning h3 mb-3">04. INTEGRANTES</h2>
+                <div class="separador mx-auto"></div>
+            </div>
+
+            <div class="row justify-content-center g-4">
+                <div class="col-md-5 col-lg-6">
+                    <div class="recuadro-destacado p-4 text-center">
+                        <div class="iniciales-integrante mx-auto mb-3">AC</div>
+                        <h3 class="h5 fw-bold text-white mb-1">Analía Canteros</h3>
+                        <p class="text-warning small fuente-juego mt-2 mb-0">DESARROLLO & DISEÑO</p>
+                    </div>
+                </div>
+
+                <div class="col-md-5 col-lg-6">
+                    <div class="recuadro-destacado p-4 text-center">
+                        <div class="iniciales-integrante mx-auto mb-3">AB</div>
+                        <h3 class="h5 fw-bold text-white mb-1">Azul Benítez</h3>
+                        <p class="text-warning small fuente-juego mt-2 mb-0">DESARROLLO & DISEÑO</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container text-end mt-3">
+            <a href="#top" class="volver-arriba fuente-juego">↑ SUBIR</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 text-center border-top border-secondary bg-black">
+        <div class="container">
+            <p class="small text-secondary mb-0">
+                Fast & Food, 2026 — Trabajo Final desarrollado con HTML, CSS y Bootstrap 5.
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- LIBRERIA PARA LINKEAR FACIL EL JUEGO Y LA AVENTURA-->
+    <script src="https://cdn.jsdelivr.net/gh/entorno3/sketch-dialog@2.0.0/sketch-dialog.js"></script>
+</body>
+
+</html>

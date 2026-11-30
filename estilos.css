@@ -1,0 +1,156 @@
+/* Variables de colores principales */
+:root {
+    --fondo-principal: #16141c;
+    --fondo-secundario: #0f0d13;
+    --fondo-tarjeta: #211e29;
+    --amarillo-principal: #ffc107;
+    --rojo-acento: #e63946;
+    --borde-suave: #4a4458;
+}
+
+                                  
+html {
+    scroll-behavior: smooth; /* Hace que el desplazamiento a secciones con #id sea suave */
+}
+
+body {
+    background-color: var(--fondo-principal);
+    color: #f1f1f1;
+    font-family: 'Space Grotesk', sans-serif;
+    padding-top: 60px;
+}
+
+/* Tipografía pixelada para títulos, botones  */
+.fuente-juego {
+    font-family: 'Press Start 2P', monospace;
+    line-height: 1.5;
+}
+
+/* Barra de navegación superior */
+.barra-nav {
+    background-color: rgba(15, 13, 19, 0.95);
+    border-bottom: 3px solid var(--amarillo-principal);
+}
+
+/* Estilo de los enlaces del menú de navegación */
+.nav-link {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+/* Resalta en amarillo el enlace activo o cuando se pasa el mouse */
+.nav-link.active, .nav-link:hover {
+    color: var(--amarillo-principal) !important; /*el importan es para que tome este color y no el del boostrap*/
+}
+
+/* Portada principal */
+.seccion-portada {
+    min-height: 85vh;
+    background: radial-gradient(circle at center, #2a2235 0%, #0f0d13 100%);
+    border-bottom: 4px solid var(--borde-suave);
+    padding: 4rem 0;
+}
+
+.sombra-titulo {
+    text-shadow: 4px 4px 0px var(--rojo-acento);
+}
+
+.subtitulo-portada {
+    max-width: 680px;
+    color: #d1cddb;
+}
+
+/* Fondo oscuro para secciones  */
+.fondo-oscuro {
+    background-color: var(--fondo-principal);
+}
+
+/* Fondo mas oscuro para contrastar con las secciones anteriores */
+.fondo-profundo {
+    background-color: var(--fondo-secundario);
+}
+
+/* Linea separadora  debajo de los titulos*/
+.separador {
+    width: 80px;
+    height: 4px;
+    background-color: var(--rojo-acento);
+}
+
+.recuadro-destacado {
+    background-color: var(--fondo-tarjeta);
+    border: 3px solid var(--amarillo-principal);
+    box-shadow: 6px 6px 0px #000000;
+}
+
+/* Tarjeta de cada etapa */
+.tarjeta-proceso {
+    background-color: var(--fondo-tarjeta);
+    border: 3px solid var(--borde-suave);
+    box-shadow: 5px 5px 0px #000000;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+
+.tarjeta-proceso:hover {
+    transform: translate(-2px, -2px);
+    border-color: var(--amarillo-principal);
+}
+
+.boton-principal {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.75rem;
+    border-radius: 0;
+    padding: 14px 12px;
+    border: 3px solid #000;
+    box-shadow: 4px 4px 0px #000;
+    transition: all 0.1s ease;
+}
+
+/* Efecto de boton presionado para al hacer clic */
+.boton-principal:active {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0px #000;
+}
+
+.etiqueta {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.65rem;
+    border-radius: 0;
+    padding: 8px 12px;
+}
+
+/* Recuadro oscuro tipo pantalla de juego arriba de cada tarjeta de jugar */
+.recuadro-juego {
+    height: 140px;
+    background-color: #0b0a0e;
+    border: 3px inset var(--borde-suave);
+}
+
+/* Cuadrado  para la parte de equipo */
+.iniciales-integrante {
+    width: 72px;
+    height: 72px;
+    background-color: var(--rojo-acento);
+    color: #fff;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid var(--amarillo-principal);
+    box-shadow: 4px 4px 0px #000;
+}
+
+.volver-arriba {
+    color: #adb5bd;
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    transition: color 0.2s ease;
+}
+.volver-arriba:hover {
+    color: #ffc107;
+}
